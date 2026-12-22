@@ -15,7 +15,8 @@ Ninguna de las dos consulta TFS. En el servidor, el correo de estatus se descarg
 1. Baja los 4 ZIP (`SICE-demo-parte-1-de-4.zip` … `-4-de-4.zip`).
 2. En cada uno: clic derecho → Propiedades → marca «Desbloquear» → Aceptar.
 3. Descomprime los 4 en la misma carpeta, por ejemplo `C:\SICE-demo`. Juntos forman la carpeta `SICE-demo` completa.
-4. Doble clic en `Crear acceso directo.cmd` (iconos «SICE servidor» y «SICE demo» en el Escritorio).
+4. Doble clic en `Crear acceso directo.cmd` (iconos «SICE servidor» y «SICE demo» en el Escritorio). Los iconos abren SICE en
+   su propia ventana, sin consola, porque en algunas PC Windows no deja abrir un `.cmd` desde un acceso directo.
 5. **Servidor:** abre «SICE servidor». La primera vez pregunta el dominio del correo y el usuario y nombre del jefe, y muestra
    una sola vez su contraseña temporal. Para que otras PC entren, el Firewall de Windows tiene que permitir el puerto 8480
    (lo autoriza Infraestructura; el comando está en `LEEME.txt`).
@@ -26,7 +27,7 @@ Más detalle en `LEEME.txt`, dentro de la carpeta.
 
 | Archivo | SHA-256 |
 |---|---|
-| `SICE-demo-parte-1-de-4.zip` | `40ddc06033250cfca99342aa0f3be983d8dc1eb49c5eb200922375315b20b1be` |
-| `SICE-demo-parte-2-de-4.zip` | `cdaa77ae03a826a544abfe2f8b2f64f3d74f738cd7842fe67c28944d9db8b469` |
-| `SICE-demo-parte-3-de-4.zip` | `adc562570e16017045e5bc0bcac6a0fc8a10698b828806c2e37f6ae492c17a4e` |
-| `SICE-demo-parte-4-de-4.zip` | `7acd465706c25907414ec1c9351f0336cd6960f660e3ccc821c5e89d878cbb2f` |
+| `SICE-demo-parte-1-de-4.zip` | `9e084996f86407c11d317c67eca4e968841fb84b13edbabdd6f498619ee628fb` |
+| `SICE-demo-parte-2-de-4.zip` | `734f1f93c33228e2c818bb71a21599b439fa628acfbe75501651556514b1a06c` |
+| `SICE-demo-parte-3-de-4.zip` | `9ddd629aa5daa1629fc5ee18920a6472b71ba3d1e49359caedea2c20eab0c388` |
+| `SICE-demo-parte-4-de-4.zip` | `3def865445013054e5cab47fe5f055f807ddf5a517f7e9b874290669777626a2` |
