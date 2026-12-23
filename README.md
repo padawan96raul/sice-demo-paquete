@@ -31,7 +31,7 @@ Más detalle en `LEEME.txt`, dentro de la carpeta.
 
 | Archivo | SHA-256 |
 |---|---|
-| `SICE-demo-parte-1-de-4.zip` | `271890aa7516d8b5c2f7b0507b763a7af024d7269d42d210db032208c37aea62` |
-| `SICE-demo-parte-2-de-4.zip` | `a8acb66926dbc56bc870e7b386092375c5ce61ab0bbbf8ea9e4ae78ca7d87982` |
-| `SICE-demo-parte-3-de-4.zip` | `46fe377a8ece86c0d9cf08c4efcef1a1c2615d07e35a928676d23cedacef8fc9` |
-| `SICE-demo-parte-4-de-4.zip` | `53356c25ed5eb30f50dd2ea8566cffb1cfe2be1efe658906cf0415bc46255e6c` |
+| `SICE-demo-parte-1-de-4.zip` | `9ce20da1a3bebd00f9b56301b2450b512d3970f63d370d1de18eb193d7f90347` |
+| `SICE-demo-parte-2-de-4.zip` | `3b6493aa3b0940065906c6ed3cc0503568fc09bd847c3342e893ce2113630210` |
+| `SICE-demo-parte-3-de-4.zip` | `795ea297f7427feef390e27ae157cfc967b09594ad57520c9568120526b4cd0f` |
+| `SICE-demo-parte-4-de-4.zip` | `6477b9b40d472bc7151f608d260a7f751e020d795f590859d5e62c64b56d1a0f` |
