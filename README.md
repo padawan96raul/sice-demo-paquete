@@ -8,7 +8,11 @@ y PostgreSQL 16. No hay que instalar nada. Se abre de dos formas, con datos sepa
 | `SICE servidor.cmd` | Trabajar con el equipo. Corre en la PC del jefe de área y cada persona entra desde su navegador a `http://<PC del jefe>:8480/`. Sin datos de prueba; cuentas con contraseña propia de SICE (alta por el jefe con contraseña temporal, «Solicita tu cuenta», restablecer). |
 | `SICE demo.cmd` | Mostrar el sistema. Solo en esa PC, con datos ficticios («(demo)», `@ejemplo.mx`), buzón simulado y directorio de prueba. |
 
-Ninguna de las dos consulta TFS. En el servidor, el correo de estatus se descarga como `.eml` para enviarlo con Outlook.
+TFS y el correo se usan con la cuenta del Instituto de cada persona: cada quien la captura en SICE, «Mi conexión» (se guarda
+cifrada con una llave que solo existe en la PC del jefe y nunca se muestra). Cuando la contraseña cambia en el Instituto y TFS o el
+correo la rechazan, SICE avisa y la vuelve a pedir. En el servidor, TFS se enciende con `tfs.hosts` en `sice-servidor.properties`;
+sin eso, los hallazgos se cargan con archivo o pegando la tabla y el correo se descarga como `.eml`. La demo no toca sistemas reales:
+trae un TFS y un buzón simulados que piden la cuenta igual (la contraseña es la clave de la sesión).
 
 ## Cómo se usa
 
@@ -27,7 +31,7 @@ Más detalle en `LEEME.txt`, dentro de la carpeta.
 
 | Archivo | SHA-256 |
 |---|---|
-| `SICE-demo-parte-1-de-4.zip` | `3f2e3054e6bdb55507bded8c3114a88f42e993daa760ebb70fc8867efbca35ae` |
-| `SICE-demo-parte-2-de-4.zip` | `7392e83fcac2e5baeed59bd34f27ae64c137c3fe2d5b3a33194a2138cbbf99df` |
-| `SICE-demo-parte-3-de-4.zip` | `f75cd0ecff4436942ccdf8f3ab9623093bf180a9616c74e460bd6599c1e9d985` |
-| `SICE-demo-parte-4-de-4.zip` | `b973b7d6f6e80da35b724d6663d28d254125214f6fee9fd0c8c0debd6ba62278` |
+| `SICE-demo-parte-1-de-4.zip` | `271890aa7516d8b5c2f7b0507b763a7af024d7269d42d210db032208c37aea62` |
+| `SICE-demo-parte-2-de-4.zip` | `a8acb66926dbc56bc870e7b386092375c5ce61ab0bbbf8ea9e4ae78ca7d87982` |
+| `SICE-demo-parte-3-de-4.zip` | `46fe377a8ece86c0d9cf08c4efcef1a1c2615d07e35a928676d23cedacef8fc9` |
+| `SICE-demo-parte-4-de-4.zip` | `53356c25ed5eb30f50dd2ea8566cffb1cfe2be1efe658906cf0415bc46255e6c` |
