@@ -7,6 +7,7 @@ y PostgreSQL 16. No hay que instalar nada. Se abre de dos formas, con datos sepa
 |---|---|
 | `SICE servidor.cmd` | Trabajar con el equipo. Corre en la PC del jefe de área y cada persona entra desde su navegador a `http://<PC del jefe>:8480/`. Sin datos de prueba; cuentas con contraseña propia de SICE (alta por el jefe con contraseña temporal, «Solicita tu cuenta», restablecer). |
 | `SICE demo.cmd` | Mostrar el sistema. Solo en esa PC, con datos ficticios («(demo)», `@ejemplo.mx`), buzón simulado y directorio de prueba. |
+| `Cargar datos de la 4.13.cmd` | Pasar a SICE servidor los proyectos, cuentas e historial de una PC que usaba la versión 4.13: con SICE cerrado, arrastra su `estatus.db` (con la carpeta `adjuntos` al lado) sobre este archivo. Simula, muestra un reporte y solo carga si confirmas; antes guarda un respaldo. |
 
 TFS y el correo se usan con la cuenta del Instituto de cada persona: cada quien la captura en SICE, «Mi conexión» (se guarda
 cifrada con una llave que solo existe en la PC del jefe y nunca se muestra). Cuando la contraseña cambia en el Instituto y TFS o el
@@ -31,7 +32,7 @@ Más detalle en `LEEME.txt`, dentro de la carpeta.
 
 | Archivo | SHA-256 |
 |---|---|
-| `SICE-demo-parte-1-de-4.zip` | `44b0361f6bb87560814a5ad66caace6881fda52ea8618a74d26022da433f1b1e` |
-| `SICE-demo-parte-2-de-4.zip` | `8debcd17f9dc0eddecadcabe6b5b586a480e7741d9af271e219c6178b5b2dee8` |
-| `SICE-demo-parte-3-de-4.zip` | `b0461bcccd642043f61e83b213f633f1609ce660e5bad44dddb7e69a2350d1ea` |
-| `SICE-demo-parte-4-de-4.zip` | `00d5ff200cacaa5a881d6176a2619c7421d1bc3bb55a96a05d11b2ba2e41368b` |
+| `SICE-demo-parte-1-de-4.zip` | `942c6cc91538e84e6b7a3aa9cb4a220aadc63d0abe88ab3813131eb5ed6fd54e` |
+| `SICE-demo-parte-2-de-4.zip` | `244a2ee7c2ae6ff6e7c58a681673f32a317bac656ed83defd60dc4bad5eff13d` |
+| `SICE-demo-parte-3-de-4.zip` | `c351ad34ae737f8cb2800b6718d79a0f4c422f8ba2f0e4c9f7ff0260845eb5b7` |
+| `SICE-demo-parte-4-de-4.zip` | `bc5dfe79a79423ad5a763e48da44fae64da4aac93c779b4d2b5bf4543ff73961` |
